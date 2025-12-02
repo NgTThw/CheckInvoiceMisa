@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://dbjs7jlokkph2"]
+
+[ext_resource type="Script" uid="uid://150l7adq715d" path="res://scripts/retry_button.gd" id="1_5mc3x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0xm2m"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="RetryButton" type="Button"]
+custom_minimum_size = Vector2(0, 30)
+size_flags_vertical = 4
+tooltip_text = "Gửi lại hóa đơn điện tử"
+focus_mode = 0
+theme_override_colors/font_color = Color(0, 0.5058824, 1, 1)
+theme_override_colors/font_focus_color = Color(0, 0.5058824, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0.2362949, 0.49293035, 1)
+theme_override_colors/font_hover_color = Color(0.46147025, 0.6930169, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0.5058824, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.6542315, 0.6542323, 0.6542317, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_0xm2m")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0xm2m")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_0xm2m")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0xm2m")
+text = "Gửi lại"
+script = ExtResource("1_5mc3x")
+
+[node name="HTTPRequest" type="HTTPRequest" parent="."]

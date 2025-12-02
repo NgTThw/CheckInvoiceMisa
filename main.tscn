@@ -1,0 +1,535 @@
+[gd_scene load_steps=19 format=3 uid="uid://dambmatgadckg"]
+
+[ext_resource type="Script" uid="uid://boe0ajdqg0mcr" path="res://scripts/button_path.gd" id="1_1bvp3"]
+[ext_resource type="StyleBox" uid="uid://cx13eklclo5d4" path="res://styles/header_style.tres" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://ctx8346uxexna" path="res://main.gd" id="1_lquwl"]
+[ext_resource type="Script" uid="uid://dnf6bjxl0xndl" path="res://scripts/line_edit_path.gd" id="2_7mycd"]
+[ext_resource type="Script" uid="uid://ur3f5rlgeii0" path="res://scripts/table.gd" id="4_7mycd"]
+[ext_resource type="Script" uid="uid://0a1fkiyism7e" path="res://scripts/fill_disabled.gd" id="5_lquwl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dg77c"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0.5254902, 0.92941177, 0.7882353)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5vw27"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0.5254902, 0.92941177, 0.7882353)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kek77"]
+bg_color = Color(0, 0.42836142, 0.87417084, 0.8)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4c57u"]
+bg_color = Color(0, 0.44313726, 0.9019608, 0.89411765)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_efxa6"]
+bg_color = Color(0, 0.44313726, 0.9019608, 0.75686276)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h2yge"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(4.5820474e-05, 0.52668387, 0.93002033, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1bvp3"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0, 0.43488827, 0.78027236, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lquwl"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.20390296, 0.6087623, 0.9999996, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ycdy4"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.20390296, 0.6087623, 0.9999996, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h2yge"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mycd"]
+content_margin_left = 15.0
+content_margin_top = 3.0
+content_margin_right = 15.0
+content_margin_bottom = 3.0
+bg_color = Color(4.5820474e-05, 0.52668387, 0.93002033, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_272bh"]
+content_margin_left = 15.0
+content_margin_top = 3.0
+content_margin_right = 15.0
+content_margin_bottom = 3.0
+bg_color = Color(0.35145903, 0.40217945, 0.45367837, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lquwl")
+
+[node name="BgColor" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8081029, 0.87089586, 0.92055345, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+
+[node name="VBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer2"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/MarginContainer2/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_right = 10
+
+[node name="HBoxContainer2" type="VBoxContainer" parent="VBoxContainer/MarginContainer2/VBoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label2" type="Label" parent="VBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Dữ liệu báo cáo Misa"
+
+[node name="Label" type="Label" parent="VBoxContainer/MarginContainer2/VBoxContainer/MarginContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Dữ liệu báo cáo HTParking"
+
+[node name="HBoxContainer" type="GridContainer" parent="VBoxContainer/MarginContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 2
+
+[node name="PathMisa" type="LineEdit" parent="VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_selected_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 0.3647059)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_dg77c")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_5vw27")
+placeholder_text = " Đường dẫn tới file excel báo cáo của Misa"
+script = ExtResource("2_7mycd")
+
+[node name="ButtonPathMisa" type="Button" parent="VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer" node_paths=PackedStringArray("target")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kek77")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4c57u")
+theme_override_styles/hover = SubResource("StyleBoxFlat_efxa6")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_kek77")
+theme_override_styles/focus = SubResource("StyleBoxFlat_kek77")
+text = "..."
+script = ExtResource("1_1bvp3")
+target = NodePath("../PathMisa")
+
+[node name="PathHTParking" type="LineEdit" parent="VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_selected_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 0.3647059)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_5vw27")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_5vw27")
+placeholder_text = " Đường dẫn tới file excel báo cáo doanh thu của HTParking"
+script = ExtResource("2_7mycd")
+
+[node name="ButtonPathHTParking" type="Button" parent="VBoxContainer/MarginContainer2/VBoxContainer/HBoxContainer" node_paths=PackedStringArray("target")]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_vertical = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_kek77")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4c57u")
+theme_override_styles/hover = SubResource("StyleBoxFlat_efxa6")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_kek77")
+theme_override_styles/focus = SubResource("StyleBoxFlat_kek77")
+text = "..."
+script = ExtResource("1_1bvp3")
+target = NodePath("../PathHTParking")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+
+[node name="ButtonCheck" type="Button" parent="VBoxContainer/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1bvp3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lquwl")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_ycdy4")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h2yge")
+text = "Kiểm tra sai lệch"
+
+[node name="MarginContainer3" type="MarginContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 1
+
+[node name="Title" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Dữ liệu HTParking có Misa không có"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HTParkingTable" type="GridContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 1
+theme_override_constants/v_separation = 0
+columns = 7
+script = ExtResource("4_7mycd")
+
+[node name="Label" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = " STT "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Mã thẻ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Thời gian vào"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Thời gian ra"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Mã hóa đơn điện tử"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Số tiền"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/HBoxContainer/ScrollContainer/HTParkingTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "Tổng tiền:"
+
+[node name="HTParkingTotal" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer/MarginContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+
+[node name="ButtonHTSendAll" type="Button" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_7mycd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1bvp3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lquwl")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_7mycd")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h2yge")
+text = "Gửi lại tất cả"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 1
+
+[node name="Title" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Dữ liệu Misa có HTParking không có"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MisaTable" type="GridContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 1
+theme_override_constants/v_separation = 0
+columns = 7
+script = ExtResource("4_7mycd")
+
+[node name="Label" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = " STT "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Mã thẻ"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Thời gian vào"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Thời gian ra"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label5" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Mã hóa đơn điện tử"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label6" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+text = "Số tiền"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label7" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/HBoxContainer/ScrollContainer/MisaTable"]
+custom_minimum_size = Vector2(0, 29)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/normal = ExtResource("1_ig7tw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/MarginContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "Tổng tiền:"
+
+[node name="MisaTotal" type="Label" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2/MarginContainer/HBoxContainer2"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+
+[node name="Button" type="Button" parent="VBoxContainer/MarginContainer3/HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 8
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.6872149, 0.68721503, 0.6872149, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_7mycd")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1bvp3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lquwl")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_272bh")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_h2yge")
+disabled = true
+text = "Gửi lại tất cả"
+
+[node name="FillDisabled" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4745098)
+script = ExtResource("5_lquwl")

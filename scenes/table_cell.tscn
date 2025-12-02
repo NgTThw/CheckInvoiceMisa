@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3 uid="uid://ciu8d6g0obdf8"]
+
+[ext_resource type="Script" uid="uid://dmk48xmcopxst" path="res://scripts/table_cell.gd" id="1_jorjv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_272bh"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="TableCell" type="LineEdit"]
+custom_minimum_size = Vector2(0, 30)
+size_flags_horizontal = 3
+focus_mode = 1
+theme_override_colors/font_uneditable_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_272bh")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_272bh")
+theme_override_styles/focus = SubResource("StyleBoxFlat_272bh")
+text = "Text"
+alignment = 1
+editable = false
+expand_to_text_length = true
+emoji_menu_enabled = false
+virtual_keyboard_enabled = false
+virtual_keyboard_show_on_focus = false
+middle_mouse_paste_enabled = false
+deselect_on_focus_loss_enabled = false
+drag_and_drop_selection_enabled = false
+script = ExtResource("1_jorjv")
